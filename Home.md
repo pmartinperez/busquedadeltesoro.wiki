@@ -1,5 +1,5 @@
 # La Busqueda del Tesoro wiki!
-Aplicacion para el movil para poder jugar a la busqueda del tesoro en la ciudad. Podemos elegir un tesoro a partir de una lista con todos los tesoros. Despues se realizaran todas las pistas que indica el tesoro para poder desbloquearlo. Al desbloquear el tesoro se obtienen unos logros y se puede valorar la actividad.
+Aplicacion para el movil que nos permite jugar a la busqueda del tesoro en la ciudad. Podemos elegir un tesoro a partir de una lista con todos los tesoros. Despues se realizaran todas las pistas que indica el tesoro para poder desbloquearlo. Al desbloquear el tesoro se obtienen unos logros y se puede valorar la actividad.
 ## Funcionalidades:
 * Login a traves de la PlayStore de Google.
 * Pantalla inicio con informacion del usuario: nombre, nivel, inventario, tesoros, amigos.
