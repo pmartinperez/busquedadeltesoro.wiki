@@ -8,5 +8,6 @@ Aplicacion para el movil para poder jugar a la busqueda del tesoro en la ciudad.
 * Acceder a foro de ayuda y soporte.
 * Al encontrar un tesoro permitir al usuario valorar la actividad.
 * Obtencion de logros o insignias.
+
 ## Tecnologia usada:
 * [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) para el reconocimiento de objetos
