@@ -1,6 +1,6 @@
-La Busqueda del Tesoro wiki!
+# ## La Busqueda del Tesoro wiki!
 Aplicacion para el movil para poder jugar a la busqueda del tesoro en la ciudad. Podemos elegir un tesoro a partir de una lista con todos los tesoros. Despues se realizaran todas las pistas que indica el tesoro para poder desbloquearlo. Al desbloquear el tesoro se obtienen unos logros y se puede valorar la actividad.
-Funcionalidades:
+## Funcionalidades:
 * Login a traves de la PlayStore de Google.
 * Pantalla inicio con informacion del usuario: nombre, nivel, inventario, tesoros, amigos.
 * Mostrar lista de los tesoros organizados por proximidad, dificultad, popularidad, en curso, terminados.
@@ -8,5 +8,5 @@ Funcionalidades:
 * Acceder a foro de ayuda y soporte.
 * Al encontrar un tesoro permitir al usuario valorar la actividad.
 * Obtencion de logros o insignias.
-Tecnologia usada:
+## Tecnologia usada:
 * [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) para el reconocimiento de objetos
